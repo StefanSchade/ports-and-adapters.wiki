@@ -17,18 +17,21 @@ Most SERVICES discussed in the literature are purely technical and belong in the
 Eric, Evans. Domain-Driven Design (S.106). Pearson Education. Kindle-Version. 
 ....
 
-Of course it is all about seperating the logic by layers. 
 
-|=======================
-|Infrastructure Layer    | abc
-|Application Layer    | def
-|Domain Layer    | ghi
-|======================
+== Role of the Services in the specific layers
 
 
-== Role of the Services in the Application and Domain Layer
+
+=== adapter
+
+=== application
+
 
 Together the services should implement the functionality offered to a caller by orchestrating the logic inside the domain objects. 
+
+
+
+=== domain
 
 == Differentiating between Application Services and Domain Services
 
