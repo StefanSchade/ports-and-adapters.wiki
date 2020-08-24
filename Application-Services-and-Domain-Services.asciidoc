@@ -9,9 +9,22 @@
 
 == What is a service
 
-This pattern is focused on those SERVICES that have an important meaning in the domain in their own right, but of course SERVICES are not used only in the domain layer. It takes care to distinguish SERVICES that belong to the domain layer from those of other layers, and to factor responsibilities to keep that distinction sharp.
+Services are traditionally found in the infrastructure layer and encapsulate functionality. In the "blue book", E. Evans makes a point of seperating these from domain an application services. 
+
+....
+Most SERVICES discussed in the literature are purely technical and belong in the infrastructure layer. Domain and application SERVICES collaborate with these infrastructure SERVICES.
 
 Eric, Evans. Domain-Driven Design (S.106). Pearson Education. Kindle-Version. 
+....
+
+Of course it is all about seperating the logic by layers. 
+
+|=======================
+|Infrastructure Layer    | abc
+|Application Layer    | def
+|Domain Layer    | ghi
+|======================
+
 
 == Role of the Services in the Application and Domain Layer
 
