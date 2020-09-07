@@ -63,9 +63,38 @@ module.exports = {
     filename: 'bundled.js',
     path: path.resolve(__dirname, 'app')
   },
-  mode: 'development'
+  mode: 'development',
+  watch: true
 }
 -----
+
+== postcss 
+
+==== plugin for ide
+
+PostCSS alows CSS shorthands, therefore we need an ide plugin to handle it. 
+
+===== Visual Studio Code 
+
+* Open the VS Code settings screen (control + comma on Windows, cmd + comma on Mac) 
+* click the icon towards the top right corner of the app window (Open JSON settings)
+* In the file that it opens, paste in the following code:
+
+[source]
+-----
+"files.associations": {
+        "*.css": "scss"
+}
+
+Now VS Code will understand nested CSS rules as well as simple variable syntax. 95% match for postCSS
+
+
+==== intellij
+
+https://plugins.jetbrains.com/plugin/8578-postcss[intellij plugin]
+
+
+
 
 
 
