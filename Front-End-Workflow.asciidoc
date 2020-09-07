@@ -29,12 +29,44 @@ https://www.npmjs.com[npm website] for information on the packages
 npm init -y
 npm install lodash
 npm install normalize.css
+npm install webpack webpack-cli --save-dev
 ------
+
+
+--save-dev is used to save the package for development purpose. Example: unit tests, minification..
+--save is used to save the package required for the application to run.
 
 
 npm install
 
-== Webpack
+== Webpack installation
 
 https://www.npmjs.com/package/webpack[Webpack] is the most important dependency
+
+Create a file `webpack.config.js` in the root directory of the module that contains a JSON datastructure to configure webpack
+
+== Scripts 
+
+Configured in the `package.json`
+
+npm scripts can be run from the comandline
+
+dev 
+
+[source]
+-----
+const path = require('path')
+
+module.exports = {
+  entry: './app/assets/scripts/App.js',
+  output: {
+    filename: 'bundled.js',
+    path: path.resolve(__dirname, 'app')
+  },
+  mode: 'development'
+}
+-----
+
+
+
 
