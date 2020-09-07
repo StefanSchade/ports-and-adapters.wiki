@@ -70,9 +70,15 @@ module.exports = {
 
 == postcss 
 
+nested css
+* Less
+* Sass
+* Stylus
+* PostCSS 
+
 ==== plugin for ide
 
-PostCSS alows CSS shorthands, therefore we need an ide plugin to handle it. 
+PostCSS alows CSS shorthands nested css, therefore we need an ide plugin to handle it. 
 
 ===== Visual Studio Code 
 
@@ -85,6 +91,7 @@ PostCSS alows CSS shorthands, therefore we need an ide plugin to handle it.
 "files.associations": {
         "*.css": "scss"
 }
+-----
 
 Now VS Code will understand nested CSS rules as well as simple variable syntax. 95% match for postCSS
 
@@ -92,6 +99,38 @@ Now VS Code will understand nested CSS rules as well as simple variable syntax. 
 ==== intellij
 
 https://plugins.jetbrains.com/plugin/8578-postcss[intellij plugin]
+
+
+
+==== prepare webpack
+
+[source]
+-----
+npm install css-loader style-loader --save-dev
+-----
+
+[source]
+-----
+ module: {
+    rules: [
+      {
+        test: /\.css$/i,
+        use: ['css-loader']
+      }
+    ]
+  }
+-----
+
+==== css files
+
+add css files to project
+
+load css from *javascript* not from html
+
+[source]
+------
+import '../styles/styles.css'
+-----
 
 
 
