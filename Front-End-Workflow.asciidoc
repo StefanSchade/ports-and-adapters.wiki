@@ -39,7 +39,7 @@ npm install webpack webpack-cli --save-dev
 
 npm install
 
-== Webpack installation
+== Webpack installation css
 
 https://www.npmjs.com/package/webpack[Webpack] is the most important dependency
 
@@ -52,6 +52,8 @@ Configured in the `package.json`
 npm scripts can be run from the comandline
 
 dev 
+
+
 
 [source]
 -----
@@ -68,6 +70,16 @@ module.exports = {
 }
 -----
 
+
+
+
+
+
+== Webpack installation postcss
+
+
+
+
 == postcss 
 
 nested css
@@ -75,6 +87,8 @@ nested css
 * Sass
 * Stylus
 * PostCSS 
+
+
 
 ==== plugin for ide
 
@@ -107,7 +121,12 @@ https://plugins.jetbrains.com/plugin/8578-postcss[intellij plugin]
 [source]
 -----
 npm install css-loader style-loader --save-dev
+npm install postcss-loader --save-dev
+npm install postcss-simple-vars postcss-nested autoprefixer --save-dev 
 -----
+
+
+
 
 [source]
 -----
@@ -115,11 +134,15 @@ npm install css-loader style-loader --save-dev
     rules: [
       {
         test: /\.css$/i,
-        use: ['style-loader','css-loader']
+        use: ['style-loader','css-loader',{
+
+}]
       }
     ]
   }
 -----
+
+
 
 ==== css files
 
