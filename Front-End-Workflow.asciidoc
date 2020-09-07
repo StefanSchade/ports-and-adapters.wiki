@@ -115,7 +115,7 @@ npm install css-loader style-loader --save-dev
     rules: [
       {
         test: /\.css$/i,
-        use: ['css-loader']
+        use: ['style-loader','css-loader']
       }
     ]
   }
@@ -131,6 +131,7 @@ load css from *javascript* not from html
 ------
 import '../styles/styles.css'
 -----
+
 
 
 
