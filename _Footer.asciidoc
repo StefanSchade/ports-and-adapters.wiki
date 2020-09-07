@@ -1,8 +1,8 @@
 === Sources
 
 ==== Books
-* [Eric, Evans. Domain-Driven Design. Pearson Education 2006](https://www.amazon.de/Domain-Driven-Design-Tackling-Complexity-Software/dp/0321125215)
-* [C., Martin Robert. Clean Architecture. Pearson Education.](https://www.amazon.de/Robert-C-Martin/dp/0134494164)
+* https://www.amazon.de/Domain-Driven-Design-Tackling-Complexity-Software/dp/0321125215[Eric, Evans. Domain-Driven Design. Pearson Education 2006]
+* https://www.amazon.de/Robert-C-Martin/dp/0134494164[C., Martin Robert. Clean Architecture. Pearson Education]
 * 
 ==== Blogs
 
