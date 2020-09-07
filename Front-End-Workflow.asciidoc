@@ -22,7 +22,7 @@
 == Node setup
 
 
-refer to the npmjs.com[npm website] for information on the packages
+https://www.npmjs.com[npm website] for information on the packages
 
 [source]
 ------
@@ -34,5 +34,8 @@ npm install normalize.css
 
 npm install
 
+== Webpack
+
+https://www.npmjs.com/package/webpack[Webpack]
 
 
