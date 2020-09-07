@@ -1,0 +1,36 @@
+:sectnums:
+:sectlinks:
+
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+
+== some citations from Evans
+
+How to obatin a reference to another object in OO design:
+
+* instantiate the new object
+* traverse relationships
+* retrieve the object from storage (techically a subset of creation but conceptually different) reconstitution
+
+War story about a project that did not use nr 3 resulting in an endless tagle
+A database search is globally accessible and makes it possible to go directly to any object.
+relational data bases make it natural to use the 3rd way
+
+== difference betwen the 3
+
+factory methods for creation not necessarily for reconstitution
+what do you do if nr 3 results in a corrupt aggregate?
+
+== some citations from Evans
+
+* Transients (typically VALUE OBJECTS) live brief lives, used in the client operation that created them and then discarded. No need for storage in a repo.
+* any object internal to an AGGREGATE is prohibited from access except by traversal from the root.
+* Persistent VALUE OBJECTS are usually found by traversal from some ENTITY that acts as the root of the AGGREGATE that encapsulates them.
+* In fact, a global search access to a VALUE is often meaningless, because no identity - Exception itineraries
+ 
+
+
+
