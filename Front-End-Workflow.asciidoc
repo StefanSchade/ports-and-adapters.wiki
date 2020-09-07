@@ -36,6 +36,5 @@ npm install
 
 == Webpack
 
-https://www.npmjs.com/package/webpack[Webpack]
-
+https://www.npmjs.com/package/webpack[Webpack] is the most important dependency
 
