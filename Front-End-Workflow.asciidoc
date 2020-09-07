@@ -24,9 +24,13 @@
 
 refer to the npmjs.com[npm website] for information on the packages
 
+[source]
+------
 npm init -y
 npm install lodash
 npm install normalize.css
+------
+
 
 npm install
 
