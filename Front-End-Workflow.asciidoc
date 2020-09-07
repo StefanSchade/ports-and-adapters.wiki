@@ -19,10 +19,7 @@
 
 
 
-== Elements
-
-* node / npm
-* 
+== Node setup
 
 
 refer to the npmjs.com[npm website] for information on the packages
@@ -30,4 +27,8 @@ refer to the npmjs.com[npm website] for information on the packages
 npm init -y
 npm install lodash
 npm install normalize.css
+
+npm install
+
+
 
