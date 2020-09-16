@@ -3,6 +3,10 @@
 ==== Books
 * https://www.amazon.de/Domain-Driven-Design-Tackling-Complexity-Software/dp/0321125215[Eric, Evans. Domain-Driven Design. Pearson Education 2006]
 * https://www.amazon.de/Robert-C-Martin/dp/0134494164[C., Martin Robert. Clean Architecture. Pearson Education]
+* https://www.amazon.de/Implementing-Domain-Driven-Design-Vaughn-Vernon/dp/0321834577[Implementing Domain-Driven Design, (Vaughn Vernon 2013)]
+* https://subscription.packtpub.com/book/web_development/9781789955644[Building Microservices with Spring, Dinesh Rajput, Rajesh R. V. (PAKT 2018)]
+* https://subscription.packtpub.com/book/programming/9781788834094[Hands-On Domain-Driven Design with .NET Core, Alexey Zimarev (PAKT 2019)]
+* https://subscription.packtpub.com/book/programming/9781839211966[Get Your Hands Dirty on Clean Architecture, Tom Hombergs (PAKT 2019)]
 
 ==== Blogs
 
