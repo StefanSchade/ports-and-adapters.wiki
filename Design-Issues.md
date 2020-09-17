@@ -4,6 +4,7 @@
 
 related resources:
 
+
 * Stack Overflow Discussion[https://stackoverflow.com/questions/12771343/jpa-storing-collection-of-value-objects-composed-by-entity] with answers very much unaware of the problem
 * http://thepaulrayner.com/persisting-value-objects/#:~:text=In%20the%20DDD%20sample%20app,approach%20for%201%2DMany%20relationships.[Paul Rayner: Persisting Value Objects]
 
